@@ -95,17 +95,6 @@
         "pgAdmin"
       ],
       "link": "https://github.com/ybanezelerie-arch/database-design-exercises/blob/main/lab3.sql"
-    },
-    {
-      "title": "JSON Test Project",
-      "description": "A temporary project to test automatic content loading from the portfolio JSON file.",
-      "image": "images/project-enrollment.svg",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "link": "https://github.com/ybanezelerie-arch/elerie-ybanez-portfolio"
     }
   ],
   "education": [
