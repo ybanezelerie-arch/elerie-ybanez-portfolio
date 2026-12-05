@@ -44,12 +44,12 @@
     },
     {
       "category": "Database & Frontend",
-  "items": [
-    "PostgreSQL",
-    "SQL",
-    "HTML5",
-    "CSS3",
-    "JavaScript"
+      "items": [
+        "PostgreSQL",
+        "SQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
       ]
     },
     {
@@ -74,17 +74,17 @@
       "link": "https://www.figma.com/make/nCUa9AEIpJWjAA0g2CxEPz/Student-Enrollment-Dashboard?t=MsR0wzgdRiiW2imP-20&fullscreen=1"
     },
     {
-  "title": "Student Records API",
-  "description": "A classroom CRUD exercise for managing student records through API requests, including viewing, adding, and updating student information.",
-  "image": "images/project-api.svg",
-  "technologies": [
-    "REST API",
-    "Postman",
-    "PHP",
-    "MySQL"
-  ],
-  "link": "https://github.com/ybanezelerie-arch/student-records-api."
-},
+      "title": "Student Records API",
+      "description": "A classroom CRUD exercise for managing student records through API requests, including viewing, adding, and updating student information.",
+      "image": "images/project-api.svg",
+      "technologies": [
+        "REST API",
+        "Postman",
+        "PHP",
+        "MySQL"
+      ],
+      "link": "https://github.com/ybanezelerie-arch/student-records-api."
+    },
     {
       "title": "Database Design Exercises",
       "description": "A collection of database practice activities covering tables, relationships, joins, views, indexes, and SQL queries.",
@@ -95,6 +95,17 @@
         "pgAdmin"
       ],
       "link": "https://github.com/ybanezelerie-arch/database-design-exercises/blob/main/lab3.sql"
+    },
+    {
+      "title": "JSON Test Project",
+      "description": "A temporary project to test automatic content loading from the portfolio JSON file.",
+      "image": "images/project-enrollment.svg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/ybanezelerie-arch/elerie-ybanez-portfolio"
     }
   ],
   "education": [
