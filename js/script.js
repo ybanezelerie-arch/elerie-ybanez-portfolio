@@ -59,8 +59,7 @@ function renderPortfolio(data) {
 function renderProjects(projects) {
   $("#projects-list").innerHTML = projects.map((project, index) => `
     <article class="project-card">
-      <div class="project-image"><img src="${safeURL(project.image)}" alt="Illustration for ${escapeHTML(project.title)}" loading="lazy"></div>
-      <div class="project-content">
+<div class="project-image"><img src="${escapeHTML(project.image)}" alt="Illustration for ${escapeHTML(project.title)}" loading="lazy"></div>      <div class="project-content">
         <div class="project-topline"><span>PROJECT 0${index + 1}</span><a class="project-arrow" href="${safeURL(project.link)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHTML(project.title)}">↗</a></div>
         <h3>${escapeHTML(project.title)}</h3>
         <p>${escapeHTML(project.description)}</p>

@@ -65,7 +65,7 @@
     {
       "title": "Student Enrollment Prototype",
       "description": "A Figma prototype that organizes course selection, enrollment status, and student profile information into a simple interface.",
-      "image": "images/project-enrollment.svg",
+      "image": "images/project-enrollment.jpg",
       "technologies": [
         "Figma",
         "UI/UX",
@@ -76,7 +76,7 @@
     {
       "title": "Student Records API",
       "description": "A classroom CRUD exercise for managing student records through API requests, including viewing, adding, and updating student information.",
-      "image": "images/project-api.svg",
+      "image": "images/project-api.jpg",
       "technologies": [
         "REST API",
         "Postman",
@@ -88,7 +88,7 @@
     {
       "title": "Database Design Exercises",
       "description": "A collection of database practice activities covering tables, relationships, joins, views, indexes, and SQL queries.",
-      "image": "images/project-database.svg",
+      "image": "images/project-database.jpg",
       "technologies": [
         "PostgreSQL",
         "SQL",
