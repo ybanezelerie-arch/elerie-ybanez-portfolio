@@ -1,0 +1,112 @@
+
+{
+  "personalInfo": {
+    "name": "Elerie O. Ybanez Jr.",
+    "role": "IT Student & Future Developer",
+    "tagline": "Learning by building. Growing with every line of code.",
+    "profileImage": "images/profile.svg",
+    "about": "I am an Information Technology student who enjoys exploring how technology can solve everyday problems. I am building my skills in web development, databases, and system design through class activities and personal practice. I believe good work comes from staying curious, being patient, and improving one step at a time.",
+    "interests": [
+      "Web development",
+      "Database design",
+      "UI/UX design",
+      "Technology and problem-solving"
+    ],
+    "goal": "My goal is to become a capable developer who creates useful, accessible, and thoughtfully designed digital experiences.",
+    "email": "ybanezelerie@gmail.com",
+    "location": "Philippines"
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ybanezelerie-arch",
+      "handle": "@ybanezelerie-arch"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/elerie.ybanez.9/",
+      "handle": "elerie.ybanez.9"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/eliejjj/?hl=en",
+      "handle": "@eliejjj"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Database & Frontend",
+  "items": [
+    "PostgreSQL",
+    "SQL",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+      ]
+    },
+    {
+      "category": "Tools & Design",
+      "items": [
+        "Visual Studio Code",
+        "Postman",
+        "Figma"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Enrollment Prototype",
+      "description": "A Figma prototype that organizes course selection, enrollment status, and student profile information into a simple interface.",
+      "image": "images/project-enrollment.svg",
+      "technologies": [
+        "Figma",
+        "UI/UX",
+        "Prototyping"
+      ],
+      "link": "https://www.figma.com/"
+    },
+    {
+  "title": "Student Records API",
+  "description": "A classroom CRUD exercise for managing student records through API requests, including viewing, adding, and updating student information.",
+  "image": "images/project-api.svg",
+  "technologies": [
+    "REST API",
+    "Postman",
+    "PHP",
+    "MySQL"
+  ],
+  "link": "https://github.com/ybanezelerie-arch/student-records-api."
+},
+    {
+      "title": "Database Design Exercises",
+      "description": "A collection of database practice activities covering tables, relationships, joins, views, indexes, and SQL queries.",
+      "image": "images/project-database.svg",
+      "technologies": [
+        "PostgreSQL",
+        "SQL",
+        "pgAdmin"
+      ],
+      "link": "https://github.com/"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2021 – 2027",
+      "description": "Coursework and hands-on activities in programming, web systems, database management, information systems, and information security."
+    }
+  ],
+  "footer": {
+    "identity": "Elerie Ybanez",
+    "copyright": "Made with curiosity and code."
+  }
+}
